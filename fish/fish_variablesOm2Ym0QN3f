@@ -1,0 +1,5 @@
+# This file contains fish universal variable definitions.
+# VERSION: 3.0
+SETUVAR __fish_initialized:4300
+SETUVAR fish_greeting:\x1d
+SETUVAR fish_user_paths:/home/eric/\x2eemacs\x2ed/bin\x1e/home/eric/\x2econfig/emacs/bin\x1e/home/rain/\x2econfig/emacs/bin\x1e/home/rain/\x2edotnet/tools\x1e/home/rain/\x2econfig/emacs/bin

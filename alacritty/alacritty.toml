@@ -1,0 +1,16 @@
+[terminal]
+shell = "fish"
+# shell = "/home/rain/Projects/Messing-with-c/crush"
+[general]
+import = [
+    "~/.config/alacritty/themes/themes/catppuccin_frappe.toml"
+]
+[window]
+# TRANSPARENCY
+# opacity = 0.5
+opacity = 1.0
+
+[font]
+size = 19.0
+[font.normal]
+family = "JetbrainsMono Nerd Font"
