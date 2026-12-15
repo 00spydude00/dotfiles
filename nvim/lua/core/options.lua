@@ -1,4 +1,6 @@
 vim.g.mapleader = " "
+vim.g.neovide_scale_factor = 1.3
+vim.o.guifont = "JetbrainsMono Nerd Font"
 vim.opt.tabstop = 4
 vim.opt.shiftwidth = 4
 vim.opt.conceallevel = 1
@@ -21,3 +23,5 @@ vim.fn.sign_define("LspDiagnosticsSignError", { text = "", texthl = "LspDiagn
 vim.fn.sign_define("LspDiagnosticsSignWarning", { text = "", texthl = "LspDiagnosticsDefaultWarning" })
 vim.fn.sign_define("LspDiagnosticsSignInformation", { text = "", texthl = "LspDiagnosticsDefaultInformation" })
 vim.fn.sign_define("LspDiagnosticsSignHint", { text = "", texthl = "LspDiagnosticsDefaultHint" })
+
+require("vim._core.ui2").enable()

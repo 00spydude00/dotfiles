@@ -2,10 +2,7 @@
 require("core.options")
 require("core.keymaps")
 require("core.lazy")
-
--- Plugin-specific config
-require("plugins.cmp")
-require("plugins.lsp")
+require("core.lsp")
 
 -- Transparency
 require("core.transparency")
