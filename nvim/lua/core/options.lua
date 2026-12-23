@@ -1,5 +1,7 @@
 vim.g.mapleader = " "
 vim.g.neovide_scale_factor = 1.3
+-- vim.g.neovide_opacity = 0.9
+vim.g.neovide_normal_opacity = 0.5
 vim.o.guifont = "JetbrainsMono Nerd Font"
 vim.opt.tabstop = 4
 vim.opt.shiftwidth = 4
