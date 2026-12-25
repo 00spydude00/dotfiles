@@ -37,6 +37,7 @@ hl.monitor({
 
 -- Set programs that you use
 local terminal    = "alacritty"
+local browser	  = "firefox"
 local fileManager = "dolphin"
 local menu        = "wofi --show drun"
 local editor	  = "neovide --chdir ~/Projects"
@@ -110,7 +111,7 @@ hl.config({
 					"rgb(8caaee)",
 					"rgb(babbf1)"
 				},
-				angle = 45,
+				angle = 30,
 			},
             -- active_border   = "rgb(e78284)",
             inactive_border = "rgb(48,52,70)",
@@ -287,8 +288,8 @@ local mainMod = "ALT" -- Sets "ALT" key as main modifier
 
 -- Example binds, see https://wiki.hypr.land/configuring/core/binds/ for more
 hl.bind(mainMod .. " + RETURN", hl.dsp.exec_cmd(terminal))
-hl.bind(mainMod .. " + T", hl.dsp.exec_cmd("firefox"))
-hl.bind(mainMod .. " + J", hl.dsp.exec_cmd(editor))
+hl.bind(mainMod .. " + T", hl.dsp.exec_cmd(browser))
+hl.bind(mainMod .. " + O", hl.dsp.exec_cmd(editor))
 local closeWindowBind = hl.bind(mainMod .. " + Q", hl.dsp.window.close())
 -- closeWindowBind:set_enabled(false)
 hl.bind(mainMod .. " + SHIFT + E", hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'"))
