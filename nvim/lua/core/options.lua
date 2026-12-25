@@ -13,6 +13,10 @@ vim.cmd("set number")
 vim.cmd("set relativenumber")
 vim.cmd("set nowrap")
 
+if not vim.tbl_islist then
+	vim.tbl_islist = vim.islist
+end
+
 vim.opt.signcolumn = "yes"
 
 vim.diagnostic.config({
