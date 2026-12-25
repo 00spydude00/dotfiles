@@ -3,7 +3,7 @@ shell = "fish"
 # shell = "/home/rain/Projects/Messing-with-c/crush"
 [general]
 import = [
-    "~/.config/alacritty/themes/themes/catppuccin_frappe.toml"
+    "~/.config/alacritty/themes/themes/catppuccin.toml"
 ]
 [window]
 # TRANSPARENCY
