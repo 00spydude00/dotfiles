@@ -1,4 +1,5 @@
 vim.g.mapleader = " "
+vim.g.maplocalleader = ","
 vim.g.neovide_scale_factor = 1.3
 -- vim.g.neovide_opacity = 0.9
 vim.g.neovide_normal_opacity = 0.5
