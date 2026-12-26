@@ -25,10 +25,11 @@ return {
 			}
 			dashboard.section.header.opts.hl = "AlphaHeader"
 			dashboard.section.buttons.val = {
-				dashboard.button("o", " New File", "<cmd>ene<CR>"),
-				dashboard.button("p", " Open File", "<cmd>Telescope find_files<CR>"),
-				dashboard.button("r", " Recent", "<cmd>Telescope oldfiles<CR>"),
-				dashboard.button("q", " Quit", "<cmd>q<CR>"),
+				dashboard.button("o", "New File", "<cmd>ene<CR>"),
+				dashboard.button("p", "Open File", "<cmd>Telescope find_files<CR>"),
+				dashboard.button("r", "Recent", "<cmd>Telescope oldfiles<CR>"),
+				dashboard.button("n", "Notes", "<cmd>Neorg workspace notes<CR>"),
+				dashboard.button("q", "Quit", "<cmd>q<CR>"),
 			}
 			require("alpha").setup(
 				dashboard.config
