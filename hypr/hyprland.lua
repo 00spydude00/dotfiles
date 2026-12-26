@@ -40,7 +40,7 @@ local terminal    = "alacritty"
 local browser	  = "firefox"
 local fileManager = "dolphin"
 local menu        = "wofi --show drun"
-local editor	  = "neovide --chdir ~/Projects"
+local editor	  = "neovide --chdir ~/Projects --no-multigrid"
 
 
 -------------------
