@@ -8,6 +8,8 @@ vim.keymap.set("n", "<S-h>", "<C-w>h")
 vim.keymap.set("n", "<S-j>", "<C-w>j")
 vim.keymap.set("n", "<S-k>", "<C-w>k")
 vim.keymap.set("n", "<S-l>", "<C-w>l")
+vim.keymap.set("n", "<leader>v", "<C-w>v")
+vim.keymap.set("n", "<leader>s", "<C-w>s")
 
 vim.keymap.set("n", "<leader>q", "<cmd>Alpha<CR>")
 vim.keymap.set("n", "<leader>.", "<cmd>Oil<CR>")
